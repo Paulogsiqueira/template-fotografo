@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Studio Lente — fotografia de casamentos, ensaios e eventos. Registrando momentos que ficam para sempre." />
+  <title>Studio Lente · Fotografia</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="topo">
+    <nav class="nav container">
+      <a href="#topo" class="brand">STUDIO<span>LENTE</span></a>
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#pacotes">Pacotes</a></li>
+        <li><a href="#contato" class="btn btn-primary">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">Fotografia autoral</p>
+        <h1>Momentos que<br />ficam para sempre</h1>
+        <p class="lead">Casamentos, ensaios e eventos registrados com sensibilidade, luz natural e um olhar único.</p>
+        <a href="#portfolio" class="btn btn-primary">Ver portfólio</a>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Portfólio</p>
+          <h2>Trabalhos selecionados</h2>
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-cat="todos">Todos</button>
+          <button class="filter" data-cat="casamento">Casamentos</button>
+          <button class="filter" data-cat="ensaio">Ensaios</button>
+          <button class="filter" data-cat="evento">Eventos</button>
+        </div>
+        <div class="gallery" id="gallery">
+          <figure class="shot" data-cat="casamento"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Casamento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="ensaio"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=600&q=80" alt="Ensaio" loading="lazy" /></figure>
+          <figure class="shot" data-cat="evento"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=80" alt="Evento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="casamento"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80" alt="Casamento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="ensaio"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=80" alt="Ensaio" loading="lazy" /></figure>
+          <figure class="shot" data-cat="evento"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=600&q=80" alt="Evento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="ensaio"><img src="https://images.unsplash.com/photo-1503185912284-5271ff81b9a8?auto=format&fit=crop&w=600&q=80" alt="Ensaio" loading="lazy" /></figure>
+          <figure class="shot" data-cat="casamento"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=600&q=80" alt="Casamento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="casamento"><img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=600&q=80" alt="Casamento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="ensaio"><img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=600&q=80" alt="Ensaio" loading="lazy" /></figure>
+          <figure class="shot" data-cat="evento"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=600&q=80" alt="Evento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="ensaio"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80" alt="Ensaio" loading="lazy" /></figure>
+          <figure class="shot" data-cat="casamento"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80" alt="Casamento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="evento"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=600&q=80" alt="Evento" loading="lazy" /></figure>
+          <figure class="shot" data-cat="ensaio"><img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=600&q=80" alt="Ensaio" loading="lazy" /></figure>
+          <figure class="shot" data-cat="evento"><img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&w=600&q=80" alt="Evento" loading="lazy" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="about">
+      <div class="container about-inner">
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=80" alt="Fotógrafo em ação" loading="lazy" />
+        </div>
+        <div class="about-text">
+          <p class="eyebrow">Atrás das lentes</p>
+          <h2>Prazer, sou o fotógrafo</h2>
+          <p>Há mais de 9 anos transformo instantes em memórias. Meu trabalho é sobre presença — capturar o real, a emoção e a luz de cada momento, sem poses forçadas.</p>
+          <p>Cada projeto é conduzido com calma e cuidado, do primeiro café ao álbum entregue.</p>
+          <ul class="check-list">
+            <li>+200 casamentos registrados</li>
+            <li>Entrega em alta resolução</li>
+            <li>Álbuns e vídeos opcionais</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="pacotes" class="packages">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pacotes</p>
+          <h2>Escolha o ideal para você</h2>
+        </div>
+        <div class="pkg-grid">
+          <div class="pkg"><h3>Ensaio</h3><p class="pkg-price">R$ 490</p><ul><li>1h30 de sessão</li><li>1 locação</li><li>30 fotos tratadas</li><li>Entrega digital</li></ul><a href="#contato" class="btn btn-ghost">Contratar</a></div>
+          <div class="pkg featured"><span class="tag">Mais procurado</span><h3>Casamento</h3><p class="pkg-price">R$ 2.900</p><ul><li>Cobertura completa</li><li>2 fotógrafos</li><li>400+ fotos tratadas</li><li>Álbum impresso</li></ul><a href="#contato" class="btn btn-primary">Contratar</a></div>
+          <div class="pkg"><h3>Evento</h3><p class="pkg-price">R$ 890</p><ul><li>Até 4 horas</li><li>Cobertura do evento</li><li>150 fotos tratadas</li><li>Entrega em 7 dias</li></ul><a href="#contato" class="btn btn-ghost">Contratar</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contact">
+      <div class="container contact-inner">
+        <div class="contact-text">
+          <p class="eyebrow">Vamos registrar sua história</p>
+          <h2>Solicite um orçamento</h2>
+          <p>Conte sobre o seu projeto e retorno com disponibilidade e valores.</p>
+          <ul class="info-lines">
+            <li><strong>E-mail</strong> contato@studiolente.com</li>
+            <li><strong>WhatsApp</strong> (00) 00000-0000</li>
+            <li><strong>Atendimento</strong> Toda a região · viagens sob consulta</li>
+          </ul>
+        </div>
+        <form class="contact-form" onsubmit="return false;">
+          <label>Nome<input type="text" placeholder="Seu nome" required /></label>
+          <label>WhatsApp<input type="tel" placeholder="(00) 00000-0000" required /></label>
+          <label>Tipo de projeto
+            <select><option>Casamento</option><option>Ensaio</option><option>Evento</option><option>Outro</option></select>
+          </label>
+          <label>Detalhes<textarea rows="3" placeholder="Data, local e o que você imagina"></textarea></label>
+          <button type="submit" class="btn btn-primary">Enviar</button>
+          <small>Demonstração · este formulário não envia dados.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand">STUDIO<span>LENTE</span></span>
+      <p>Fotografia de casamentos, ensaios e eventos</p>
+      <p class="muted">© <span id="year"></span> Studio Lente · Template de demonstração.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
